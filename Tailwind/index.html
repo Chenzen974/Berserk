@@ -37,14 +37,17 @@
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-4 h-4 fill-none stroke-current stroke-2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
             </button>
         </form>
-        <div class="ml-auto">
-            <div class="flex gap-[0.45rem] md:gap-[0.8rem]">
-                <button type="button" class="font-sans text-[0.7rem] md:text-[0.75rem] font-semibold px-[0.8rem] md:px-[1.3rem] py-[0.45rem] md:py-[0.55rem] border border-steel rounded-[4px] cursor-pointer bg-obsidian text-bone hover:border-blood transition-colors" data-target="login">Connexion</button>
-                <button type="button" class="font-sans text-[0.7rem] md:text-[0.75rem] font-semibold px-[0.8rem] md:px-[1.3rem] py-[0.45rem] md:py-[0.55rem] border-0 rounded-[4px] cursor-pointer bg-crimson text-bone hover:bg-blood transition-colors" data-target="signup">Inscription</button>
+        <div class="hidden md:block ml-auto">
+            <div class="flex gap-[0.8rem]">
+                <button type="button" class="font-sans text-[0.75rem] font-semibold px-[1.3rem] py-[0.55rem] border border-steel rounded-[4px] cursor-pointer bg-obsidian text-bone hover:border-blood transition-colors" data-target="login">Connexion</button>
+                <button type="button" class="font-sans text-[0.75rem] font-semibold px-[1.3rem] py-[0.55rem] border-0 rounded-[4px] cursor-pointer bg-crimson text-bone hover:bg-blood transition-colors" data-target="signup">Inscription</button>
             </div>
             <form id="login" class="hidden"></form>
             <form id="signup" class="hidden"></form>
         </div>
+        <button type="button" aria-label="Menu" class="md:hidden text-bone p-1">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-6 h-6 fill-none stroke-current stroke-2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
     </header>
     <section class="min-h-[20rem] md:min-h-[26rem] px-[1.2rem] md:px-[5.8vw] py-[3rem] md:py-[4rem] flex flex-col items-center justify-center text-center gap-[0.6rem] border-b border-steel" style="background: linear-gradient(135deg, rgba(9, 9, 11, 0.90), rgba(153, 27, 27, 0.60)), url('assets/bg-header.png') center / cover no-repeat;">
         <h1 class="text-[2rem] md:text-[3rem] font-extrabold uppercase text-bone">Klivio, l'allié de votre progression</h1>
@@ -215,7 +218,7 @@
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-[1rem] h-[1rem] fill-blood"><path d="M4,20q-0.82,0-1.41-0.59T2,18V6Q2,5.18 2.59,4.59T4,4H20q0.83,0 1.41,0.59Q22,5.18 22,6V18q0,0.82-0.59,1.41T20,20H4Zm8-7L4,8V18H20V8l-8,5Zm0-2l8-5H4l8,5ZM4,8V6V8V18V8Z"/></svg>
             <p class="text-ash">contact@klivio.fr</p>
         </div>
-        <div class="flex flex-row md:flex-col gap-[0.7rem]">
+        <div class="hidden md:flex flex-col gap-[0.7rem]">
             <button class="font-sans text-[0.75rem] font-semibold px-[1.5rem] py-[0.6rem] border border-steel rounded-[4px] cursor-pointer bg-obsidian text-bone hover:border-blood transition-colors">Connexion</button>
             <button class="font-sans text-[0.75rem] font-semibold px-[1.5rem] py-[0.6rem] border-0 rounded-[4px] cursor-pointer bg-crimson text-bone hover:bg-blood transition-colors">inscription</button>
         </div>

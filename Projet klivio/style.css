@@ -539,11 +539,17 @@ section.the > img { height: 4.2rem; width: auto; }
 
 @media (max-width: 768px) {
     header > a,
-    .search { display: none; }
+    .search,
+    .auth { display: none; }
     header { justify-content: space-between; padding: 1rem 1.2rem; }
     header > img { height: 1.5rem; }
-    .tabs { gap: 0.45rem; }
-    .tab { padding: 0.45rem 0.8rem; font-size: 0.7rem; }
+    header::after {
+        content: "";
+        width: 1.4rem;
+        height: 2px;
+        background: #fff;
+        box-shadow: 0 -6px 0 #fff, 0 6px 0 #fff;
+    }
 
     .hero { min-height: 20rem; padding: 3rem 1.2rem; }
     .hero h1 { font-size: 2rem; }
@@ -621,11 +627,7 @@ section.the > img { height: 4.2rem; width: auto; }
         padding: 2.5rem 1.2rem 1.5rem;
         row-gap: 1.8rem;
     }
-    .co {
-        display: flex;
-        flex-direction: row;
-        gap: 0.7rem;
-    }
+    .co { display: none; }
     .réseaux { flex-wrap: wrap; row-gap: 1rem; margin-top: 0.5rem; }
     .réseaux p:first-child { flex: 0 0 100%; margin-right: 0; }
 }
