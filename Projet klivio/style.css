@@ -644,3 +644,8 @@ section.the > img { height: 4.2rem; width: auto; }
     .réseaux { flex-wrap: wrap; row-gap: 1rem; margin-top: 0.5rem; }
     .réseaux p:first-child { flex: 0 0 100%; margin-right: 0; }
 }
+form[action="/traitement"] label {
+    color: #ffffff;
+    font-size: 0.85rem;
+    z-index: 10;
+}
