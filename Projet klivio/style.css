@@ -196,10 +196,10 @@ article > p:nth-of-type(3) { margin-top: 0.35rem; line-height: 1.4; }
     letter-spacing: 3px;
     font-size: 1.45rem;
     margin-top: 0.25rem;
-    -webkit-text-stroke: 1px #152238;
-    paint-order: stroke fill;
 }
-article .étoiles { padding: 0 0.6rem; }
+article .étoiles {
+    padding: 0 0.6rem;
+}
 
 .plus {
     grid-column: 1 / -1;
