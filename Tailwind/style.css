@@ -9,7 +9,7 @@ html {
     --blue: #1e90ff;
     --grad: linear-gradient(90deg, #46df85, #1e90ff);
     --grey: #f4f4f4;
-    --star: #f7b500;
+    --star: #9a6700;
     --gutter: 5.8vw;
 }
 
@@ -46,7 +46,6 @@ h2 {
     font-weight: 700;
 }
 
-/* Header */
 header {
     position: relative;
     display: flex;
@@ -101,7 +100,30 @@ header > a {
 .tab.active { background: #fff; }
 .auth .form { display: none; }
 
-/* Hero */
+/* Menu Burger */
+.burger {
+    display: none;
+    background: transparent;
+    color: #fff;
+    font-size: 1.6rem;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    z-index: 9999;
+}
+.mobile-menu {
+    display: none;
+    flex-direction: column;
+    gap: 0.8rem;
+    background: var(--navy);
+    color: #fff;
+    padding: 1rem 1.2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+.mobile-menu.open {
+    display: flex;
+}
+
 .hero {
     min-height: 26rem;
     padding: 4rem var(--gutter);
@@ -133,7 +155,6 @@ header > a {
     padding: 0.7rem 1.6rem;
 }
 
-/* Formations */
 section[class="container"],
 section[class="container 2"] {
     padding: 3rem var(--gutter) 3.5rem;
@@ -195,12 +216,18 @@ section[class="container 2"] article > p:nth-of-type(3) {
 article > p:nth-of-type(3) { margin-top: 0.35rem; line-height: 1.4; }
 
 .étoiles {
-    color: var(--star);
-    letter-spacing: 3px;
-    font-size: 1.45rem;
-    margin-top: 0.25rem;
+    display: flex;
+    gap: 4px;
+    margin-top: 0.35rem;
 }
-article .étoiles { padding: 0 0.6rem; }
+.étoiles img {
+    width: 1.25rem;
+    height: 1.25rem;
+    filter: invert(73%) sepia(93%) saturate(1352%) hue-rotate(359deg) brightness(101%) contrast(106%);
+}
+article .étoiles {
+    padding: 0 0.6rem;
+}
 
 .plus {
     grid-column: 1 / -1;
@@ -215,7 +242,6 @@ section[class="container 2"] .plus {
     color: var(--navy);
 }
 
-/* Avis */
 section[class="container 3"] {
     padding: 3rem var(--gutter) 5rem;
     display: grid;
@@ -242,7 +268,7 @@ section[class="container 3"] > p {
     grid-column: 2;
 }
 
-.Avis img,
+.Avis > img,
 section[class="container 3"] > img {
     width: 11rem;
     height: 11rem;
@@ -255,10 +281,16 @@ section[class="container 3"] > h3 {
     font-size: 1.65rem;
     font-weight: 700;
 }
-.Avis .étoiles,
-section[class="container 3"] > .étoiles {
-    font-size: 1.75rem;
-    margin-top: 0.3rem;
+section[class="container 3"] .étoiles {
+    display: flex;
+    justify-content: flex-start;
+    gap: 4px;
+    margin-top: 0.35rem;
+}
+section[class="container 3"] .étoiles img {
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 0;
 }
 .Avis p,
 section[class="container 3"] > p {
@@ -269,7 +301,6 @@ section[class="container 3"] > p {
     padding-right: 1rem;
 }
 
-/* Avantages */
 section[class="container 4"] {
     background: var(--grey);
     padding: 4rem var(--gutter);
@@ -311,7 +342,6 @@ section[class="container 4"] > img {
     align-self: center;
 }
 
-/* Créez vos formations */
 section[class="container 5"] {
     background: var(--green);
     padding: 4rem var(--gutter);
@@ -359,7 +389,6 @@ section[class="container 5"] > h2 {
     line-height: 1.45;
 }
 
-/* À propos */
 section[class="container 6"] {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -396,7 +425,6 @@ section[class="container 6"] img {
     padding: 2rem;
 }
 
-/* Contact */
 section.fin {
     padding: 3.5rem var(--gutter) 4rem;
     text-align: center;
@@ -472,7 +500,6 @@ section.fin button {
     color: var(--navy);
 }
 
-/* Footer */
 section.the {
     position: relative;
     display: grid;
@@ -539,7 +566,23 @@ section.the > img { height: 4.2rem; width: auto; }
     filter: brightness(0) invert(1);
 }
 
-/* Responsive */
+form[action="/traitement"] label {
+    color: #ffffff;
+    background-color: #152237;
+    width: fit-content;
+    padding: 0 0.25rem;
+    font-size: 0.85rem;
+    z-index: 10;
+    pointer-events: none;
+}
+form[action="/traitement"] input,
+form[action="/traitement"] textarea {
+    color: #ffffff;
+}
+form[action="/traitement"] textarea {
+    padding-top: 3rem;
+}
+
 @media (max-width: 1024px) {
     div[class="formations"],
     div[class="formations 2"] { grid-template-columns: repeat(2, 1fr); }
@@ -553,13 +596,7 @@ section.the > img { height: 4.2rem; width: auto; }
     .auth { display: none; }
     header { justify-content: space-between; padding: 1rem 1.2rem; }
     header > img { height: 1.5rem; }
-    header::after {
-        content: "";
-        width: 1.4rem;
-        height: 2px;
-        background: #fff;
-        box-shadow: 0 -6px 0 #fff, 0 6px 0 #fff;
-    }
+    .burger { display: block; }
 
     .hero { min-height: 20rem; padding: 3rem 1.2rem; }
     .hero h1 { font-size: 2rem; }
@@ -585,8 +622,9 @@ section.the > img { height: 4.2rem; width: auto; }
     section[class="container 3"] > h3,
     section[class="container 3"] > .étoiles,
     section[class="container 3"] > p { grid-column: 1; }
-    .Avis img,
+    .Avis > img,
     section[class="container 3"] > img { margin: 0 auto; }
+    section[class="container 3"] .étoiles { justify-content: center; }
     .Avis p,
     section[class="container 3"] > p { padding-right: 0; }
 

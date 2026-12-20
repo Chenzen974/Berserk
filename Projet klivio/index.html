@@ -8,12 +8,12 @@
     <link rel="stylesheet" href="style.css"> 
 </head>
 <body>
-    <header>
+<header>
         <img src="assets/logo.png" alt="Logo du site">
         <a href="les formations">Les formations</a>
         <form class="search" role="search">
-    <input type="search" placeholder="Rechercher..." aria-label="Rechercher">
-    <button type="submit" aria-label="Lancer la recherche">🔍</button>
+            <input type="search" placeholder="Rechercher..." aria-label="Rechercher">
+            <button type="submit" aria-label="Lancer la recherche">🔍</button>
         </form>
         <div class="auth">
             <div class="tabs">
@@ -23,10 +23,15 @@
             <!-- Connexion -->
             <form id="login" class="form active"></form>
             <!-- Inscription -->
-            <form id="signup" class="form">
-            </form>
+            <form id="signup" class="form"></form>
         </div>
+        <button type="button" class="burger" aria-label="Menu" onclick="document.getElementById('mobile-menu').classList.toggle('open')">☰</button>
     </header>
+    <nav id="mobile-menu" class="mobile-menu">
+        <a href="#formations">Les formations</a>
+        <button type="button">Connexion</button>
+        <button type="button">Inscription</button>
+    </nav>
     <section class="hero">
         <h1>Klivio, l'allié de votre progression</h1>
         <p>Les meilleures formations sur le développement personnel</p>

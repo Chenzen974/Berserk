@@ -100,6 +100,30 @@ header > a {
 .tab.active { background: #fff; }
 .auth .form { display: none; }
 
+/* Menu Burger */
+.burger {
+    display: none;
+    background: transparent;
+    color: #fff;
+    font-size: 1.6rem;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    z-index: 9999;
+}
+.mobile-menu {
+    display: none;
+    flex-direction: column;
+    gap: 0.8rem;
+    background: var(--navy);
+    color: #fff;
+    padding: 1rem 1.2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+.mobile-menu.open {
+    display: flex;
+}
+
 .hero {
     min-height: 26rem;
     padding: 4rem var(--gutter);
@@ -263,7 +287,6 @@ section[class="container 3"] .étoiles {
     gap: 4px;
     margin-top: 0.35rem;
 }
-
 section[class="container 3"] .étoiles img {
     width: 1.5rem;
     height: 1.5rem;
@@ -543,6 +566,23 @@ section.the > img { height: 4.2rem; width: auto; }
     filter: brightness(0) invert(1);
 }
 
+form[action="/traitement"] label {
+    color: #ffffff;
+    background-color: #152237;
+    width: fit-content;
+    padding: 0 0.25rem;
+    font-size: 0.85rem;
+    z-index: 10;
+    pointer-events: none;
+}
+form[action="/traitement"] input,
+form[action="/traitement"] textarea {
+    color: #ffffff;
+}
+form[action="/traitement"] textarea {
+    padding-top: 3rem;
+}
+
 @media (max-width: 1024px) {
     div[class="formations"],
     div[class="formations 2"] { grid-template-columns: repeat(2, 1fr); }
@@ -556,13 +596,7 @@ section.the > img { height: 4.2rem; width: auto; }
     .auth { display: none; }
     header { justify-content: space-between; padding: 1rem 1.2rem; }
     header > img { height: 1.5rem; }
-    header::after {
-        content: "";
-        width: 1.4rem;
-        height: 2px;
-        background: #fff;
-        box-shadow: 0 -6px 0 #fff, 0 6px 0 #fff;
-    }
+    .burger { display: block; }
 
     .hero { min-height: 20rem; padding: 3rem 1.2rem; }
     .hero h1 { font-size: 2rem; }
@@ -590,10 +624,7 @@ section.the > img { height: 4.2rem; width: auto; }
     section[class="container 3"] > p { grid-column: 1; }
     .Avis > img,
     section[class="container 3"] > img { margin: 0 auto; }
-
-    section[class="container 3"] .étoiles {
-        justify-content: center;
-    }
+    section[class="container 3"] .étoiles { justify-content: center; }
     .Avis p,
     section[class="container 3"] > p { padding-right: 0; }
 
@@ -647,22 +678,4 @@ section.the > img { height: 4.2rem; width: auto; }
     .co { display: none; }
     .réseaux { flex-wrap: wrap; row-gap: 1rem; margin-top: 0.5rem; }
     .réseaux p:first-child { flex: 0 0 100%; margin-right: 0; }
-}
-form[action="/traitement"] label {
-    color: #ffffff;
-    background-color: #152237;
-    width: fit-content;
-    padding: 0 0.25rem;
-    font-size: 0.85rem;
-    z-index: 10;
-    pointer-events: none;
-}
-
-form[action="/traitement"] input,
-form[action="/traitement"] textarea {
-    color: #ffffff;
-}
-
-form[action="/traitement"] textarea {
-    padding-top: 3rem;
 }

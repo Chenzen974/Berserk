@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Klivio-Acceuil</title>
+    <title>Klivio - Accueil</title>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -32,7 +32,7 @@
         <img src="assets/logo.png" alt="Logo du site" class="h-[1.5rem] md:h-[1.7rem] w-auto block">
         <a href="#formations" class="hidden md:inline-block md:ml-8 lg:ml-[11rem] text-[0.95rem] font-medium text-bone hover:text-blood transition-colors no-underline">Les formations</a>
         <form class="hidden md:flex items-center absolute left-1/2 -translate-x-1/2 md:w-[18rem] lg:w-[26rem] border border-steel focus-within:border-blood rounded-[4px] px-[0.6rem]" role="search">
-            <input type="search" placeholder="Rechercher..." aria-label="Rechercher" class="flex-1 bg-transparent border-0 text-bone placeholder-ash font-sans text-[0.75rem] py-[0.5rem] outline-none">
+            <input type="search" id="search" name="search" autocomplete="off" placeholder="Rechercher..." aria-label="Rechercher" class="flex-1 bg-transparent border-0 text-bone placeholder-ash font-sans text-[0.75rem] py-[0.5rem] outline-none">
             <button type="submit" aria-label="Lancer la recherche" class="w-[1.1rem] h-[1.1rem] p-0 border-0 bg-transparent text-bone hover:text-blood cursor-pointer flex items-center justify-center">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-4 h-4 fill-none stroke-current stroke-2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
             </button>
@@ -45,14 +45,21 @@
             <form id="login" class="hidden"></form>
             <form id="signup" class="hidden"></form>
         </div>
-        <button type="button" aria-label="Menu" class="md:hidden text-bone p-1">
+        <button type="button" aria-label="Menu" class="md:hidden text-bone p-1" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-6 h-6 fill-none stroke-current stroke-2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
     </header>
+    <nav id="mobile-menu" class="hidden md:hidden bg-obsidian border-b border-crimson/60 px-[1.2rem] py-4 flex flex-col gap-3">
+        <a href="#formations" class="text-bone hover:text-blood transition-colors text-[0.95rem] font-medium">Les formations</a>
+        <div class="flex gap-3 pt-2 border-t border-steel">
+            <button type="button" class="flex-1 font-sans text-[0.8rem] font-semibold py-2 border border-steel rounded-[4px] bg-obsidian text-bone hover:border-blood transition-colors">Connexion</button>
+            <button type="button" class="flex-1 font-sans text-[0.8rem] font-semibold py-2 border-0 rounded-[4px] bg-crimson text-bone hover:bg-blood transition-colors">Inscription</button>
+        </div>
+    </nav>
     <section class="min-h-[20rem] md:min-h-[26rem] px-[1.2rem] md:px-[5.8vw] py-[3rem] md:py-[4rem] flex flex-col items-center justify-center text-center gap-[0.6rem] border-b border-steel" style="background: linear-gradient(135deg, rgba(9, 9, 11, 0.90), rgba(153, 27, 27, 0.60)), url('assets/bg-header.png') center / cover no-repeat;">
         <h1 class="text-[2rem] md:text-[3rem] font-extrabold uppercase text-bone">Klivio, l'allié de votre progression</h1>
         <p class="text-[1rem] md:text-[1.35rem] font-semibold uppercase text-zinc-200 mb-[0.6rem]">Les meilleures formations sur le développement personnel</p>
-        <button class="font-sans text-[0.9rem] font-semibold px-[1.6rem] py-[0.7rem] border border-blood rounded-[4px] cursor-pointer bg-crimson text-bone hover:bg-blood transition-colors">En savoir plus</button>
+        <button type="button" class="font-sans text-[0.9rem] font-semibold px-[1.6rem] py-[0.7rem] border border-blood rounded-[4px] cursor-pointer bg-crimson text-bone hover:bg-blood transition-colors">En savoir plus</button>
     </section>
     <section id="formations" class="px-[1.2rem] md:px-[5.8vw] pt-[2.5rem] md:pt-[3rem] pb-[2.5rem] md:pb-[3.5rem] bg-iron text-bone">
         <h2 class="text-[1.7rem] md:text-[2.1rem] font-bold">Les formations populaires</h2>
@@ -113,7 +120,7 @@
                 </div>
                 <p class="px-[0.6rem] text-[0.98rem] text-zinc-300 mt-[0.35rem] leading-[1.4]">Optimisez vos journées et gagnez en efficacité</p>
             </article>
-            <button class="col-span-full justify-self-center font-sans text-[0.95rem] font-semibold px-[1.7rem] py-[0.75rem] border border-blood rounded-[4px] cursor-pointer bg-crimson text-bone hover:bg-blood transition-colors">Voir plus de formations</button>
+            <button type="button" class="col-span-full justify-self-center font-sans text-[0.95rem] font-semibold px-[1.7rem] py-[0.75rem] border border-blood rounded-[4px] cursor-pointer bg-crimson text-bone hover:bg-blood transition-colors">Voir plus de formations</button>
         </div>
     </section>
     <section class="px-[1.2rem] md:px-[5.8vw] pt-[2.5rem] md:pt-[3rem] pb-[2.5rem] md:pb-[3.5rem] bg-obsidian text-bone border-y border-steel">
@@ -175,7 +182,7 @@
                 </div>
                 <p class="px-[0.6rem] text-[0.98rem] text-zinc-300 mt-[0.35rem] leading-[1.4]">Inspirez, motivez et fédérez votre équipe</p>
             </article>
-            <button class="col-span-full justify-self-center font-sans text-[0.95rem] font-semibold px-[1.7rem] py-[0.75rem] border-0 rounded-[4px] cursor-pointer bg-bone text-obsidian hover:bg-blood hover:text-bone transition-colors">Voir plus de formations</button>
+            <button type="button" class="col-span-full justify-self-center font-sans text-[0.95rem] font-semibold px-[1.7rem] py-[0.75rem] border-0 rounded-[4px] cursor-pointer bg-bone text-obsidian hover:bg-blood hover:text-bone transition-colors">Voir plus de formations</button>
         </div>
     </section>
     <section class="px-[1.2rem] md:px-[5.8vw] pt-[2.5rem] md:pt-[3rem] pb-[2.5rem] md:pb-[5rem] grid grid-cols-1 md:grid-cols-2 md:grid-rows-[auto_auto_auto_auto_1fr] gap-x-[3rem] items-start text-center md:text-left bg-iron border-b border-steel">
@@ -242,7 +249,7 @@
         <h2 class="md:col-start-1 px-[1.2rem] pt-[2.5rem] pb-[1rem] md:px-0 md:pt-[5.5rem] md:pr-[4rem] md:pb-[1.5rem] md:pl-[5.8vw] uppercase font-extrabold text-[1.7rem] md:text-[2.3rem] text-bone">À propos de Klivio</h2>
         <div class="contents">
             <p class="md:col-start-1 px-[1.2rem] pb-[1rem] md:px-0 md:pr-[4rem] md:pb-[1.4rem] md:pl-[5.8vw] text-[1.1rem] md:text-[1.25rem] text-zinc-300 leading-[1.75]">Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.</p>
-            <p class="md:col-start-1 px-[1.2rem] pb-[2.5rem] md:px-0 md:pr-[4rem] md:pb-[5.5rem] md:pl-[5.8vw] text-[1.1rem] md:text-[1.25rem] text-zinc-300 leading-[1.75]"> Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités d'apprentissage de qualité</p>
+            <p class="md:col-start-1 px-[1.2rem] pb-[2.5rem] md:px-0 md:pr-[4rem] md:pb-[5.5rem] md:pl-[5.8vw] text-[1.1rem] md:text-[1.25rem] text-zinc-300 leading-[1.75]">Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités d'apprentissage de qualité</p>
             <img src="assets/logo.png" alt="fin de page" class="md:col-start-2 md:row-start-1 md:row-span-3 self-center justify-self-center w-full md:w-[65%] md:max-w-[28rem] h-auto object-contain py-[3rem] px-[22%] md:p-[2rem] bg-obsidian md:bg-transparent">
         </div>
     </section>
@@ -251,9 +258,9 @@
         <div>
             <form action="/traitement" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-y-[1.2rem] md:gap-y-[1.6rem] md:gap-x-[5rem] max-w-[68rem] mx-auto mt-[2.5rem] text-left">
                 <label for="nom" class="col-start-1 row-start-1 relative z-10 self-center px-[1.1rem] text-[0.85rem] text-zinc-300 pointer-events-none">Nom</label>
-                <input id="nom" name="nom" type="text" required class="col-start-1 row-start-1 bg-obsidian text-bone border border-steel focus:border-blood rounded-[2px] font-sans text-[0.9rem] w-full h-[2.6rem] pl-[4.5rem] pr-[1.1rem] outline-none">
+                <input id="nom" name="nom" type="text" autocomplete="name" required class="col-start-1 row-start-1 bg-obsidian text-bone border border-steel focus:border-blood rounded-[2px] font-sans text-[0.9rem] w-full h-[2.6rem] pl-[4.5rem] pr-[1.1rem] outline-none">
                 <label for="email" class="col-start-1 row-start-2 md:col-start-2 md:row-start-1 relative z-10 self-center px-[1.1rem] text-[0.85rem] text-zinc-300 pointer-events-none">E-mail</label>
-                <input id="email" name="email" type="email" required class="col-start-1 row-start-2 md:col-start-2 md:row-start-1 bg-obsidian text-bone border border-steel focus:border-blood rounded-[2px] font-sans text-[0.9rem] w-full h-[2.6rem] pl-[4.5rem] pr-[1.1rem] outline-none">
+                <input id="email" name="email" type="email" autocomplete="email" required class="col-start-1 row-start-2 md:col-start-2 md:row-start-1 bg-obsidian text-bone border border-steel focus:border-blood rounded-[2px] font-sans text-[0.9rem] w-full h-[2.6rem] pl-[4.5rem] pr-[1.1rem] outline-none">
                 <label for="message" class="col-start-1 row-start-3 md:col-start-1 md:col-span-2 md:row-start-2 relative z-10 self-start px-[1.1rem] py-[0.9rem] text-[0.85rem] text-zinc-300 pointer-events-none">Votre message</label>
                 <textarea id="message" name="message" rows="5" required class="col-start-1 row-start-3 md:col-start-1 md:col-span-2 md:row-start-2 bg-obsidian text-bone border border-steel focus:border-blood rounded-[2px] font-sans text-[0.9rem] w-full min-h-[10.5rem] pt-[2.4rem] px-[1.1rem] pb-[0.9rem] resize-y outline-none"></textarea>
                 <button type="submit" class="col-start-1 row-start-4 md:col-start-1 md:col-span-2 md:row-start-3 justify-self-center w-full md:w-[20rem] py-[0.75rem] font-sans text-[0.9rem] font-semibold border border-blood rounded-[4px] cursor-pointer bg-crimson text-bone hover:bg-blood transition-colors">Envoyer</button>
@@ -279,8 +286,8 @@
             <p class="text-ash">contact@klivio.fr</p>
         </div>
         <div class="hidden md:flex flex-col gap-[0.7rem]">
-            <button class="font-sans text-[0.75rem] font-semibold px-[1.5rem] py-[0.6rem] border border-steel rounded-[4px] cursor-pointer bg-obsidian text-bone hover:border-blood transition-colors">Connexion</button>
-            <button class="font-sans text-[0.75rem] font-semibold px-[1.5rem] py-[0.6rem] border-0 rounded-[4px] cursor-pointer bg-crimson text-bone hover:bg-blood transition-colors">inscription</button>
+            <button type="button" class="font-sans text-[0.75rem] font-semibold px-[1.5rem] py-[0.6rem] border border-steel rounded-[4px] cursor-pointer bg-obsidian text-bone hover:border-blood transition-colors">Connexion</button>
+            <button type="button" class="font-sans text-[0.75rem] font-semibold px-[1.5rem] py-[0.6rem] border-0 rounded-[4px] cursor-pointer bg-crimson text-bone hover:bg-blood transition-colors">Inscription</button>
         </div>
         <div class="col-span-full flex flex-wrap items-center gap-[0.9rem] gap-y-[1rem] mt-[0.5rem] md:mt-[2.5rem] pt-[1.5rem] border-t border-blood text-[0.75rem]">
             <p class="w-full md:w-auto md:mr-auto text-ash">© Klivio - 2025</p>    
