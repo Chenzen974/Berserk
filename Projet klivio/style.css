@@ -588,8 +588,12 @@ section.the > img { height: 4.2rem; width: auto; }
     section[class="container 3"] > h3,
     section[class="container 3"] > .étoiles,
     section[class="container 3"] > p { grid-column: 1; }
-    .Avis img,
+    .Avis > img,
     section[class="container 3"] > img { margin: 0 auto; }
+
+    section[class="container 3"] .étoiles {
+        justify-content: center;
+    }
     .Avis p,
     section[class="container 3"] > p { padding-right: 0; }
 
