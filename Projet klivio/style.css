@@ -645,13 +645,16 @@ section.the > img { height: 4.2rem; width: auto; }
     .réseaux p:first-child { flex: 0 0 100%; margin-right: 0; }
 }
 form[action="/traitement"] label {
-    color: #0f172a;
-    background: transparent;
+    color: #ffffff;
+    background-color: transparent;
     font-size: 0.85rem;
-    font-weight: 600;
+    z-index: 10;
 }
 form[action="/traitement"] label {
     color: #ffffff;
-    background-color: #0f172a;
+    background-color: #152237; /* remplace par la couleur exacte de ton input si besoin */
+    width: fit-content;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.85rem;
     z-index: 10;
 }
