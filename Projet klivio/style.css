@@ -646,24 +646,17 @@ section.the > img { height: 4.2rem; width: auto; }
 }
 form[action="/traitement"] label {
     color: #ffffff;
-    background-color: transparent;
-    font-size: 0.85rem;
-    z-index: 10;
-}
-form[action="/traitement"] label {
-    color: #ffffff;
-    background-color: #152237; /* remplace par la couleur exacte de ton input si besoin */
+    background-color: #152237;
     width: fit-content;
-    padding: 0.2rem 0.5rem;
+    padding: 0 0.25rem;
     font-size: 0.85rem;
     z-index: 10;
+    pointer-events: none;
 }
-form[action="/traitement"] label {
+
+form[action="/traitement"] input,
+form[action="/traitement"] textarea {
     color: #ffffff;
-    background-color: transparent;
-    width: fit-content;
-    font-size: 0.85rem;
-    z-index: 10;
 }
 
 form[action="/traitement"] textarea {
