@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klivio-Acceuil</title>
+    <meta name="description" content="Klivio, l'allié de votre progression. Les meilleures formations sur le développement personnel.">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: '#09090b',
+                        iron: '#141417',
+                        steel: '#27272a',
+                        crimson: '#991b1b',
+                        blood: '#dc2626',
+                        bone: '#f4f4f5',
+                        ash: '#a1a1aa',
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-obsidian text-bone font-sans antialiased">
+    <header class="sticky top-0 z-50 flex flex-wrap items-center justify-between gap-4 px-6 lg:px-[5.8vw] py-4 bg-obsidian/95 border-b border-crimson/60 backdrop-blur">
+        <img src="assets/logo.png" alt="Logo du site" class="h-7 w-auto brightness-110">
+        <a href="#formations" class="hidden md:inline-block text-sm font-semibold uppercase tracking-widest text-ash hover:text-blood transition-colors md:ml-8 lg:ml-24">Les formations</a>
+        <form class="hidden md:flex items-center w-64 lg:w-96 border border-steel focus-within:border-blood bg-iron px-3 py-1.5 transition-colors" role="search">
+            <input type="search" placeholder="Rechercher..." aria-label="Rechercher" class="w-full bg-transparent text-xs text-bone placeholder-ash outline-none">
+            <button type="submit" aria-label="Lancer la recherche" class="text-ash hover:text-blood text-sm pl-2">🔍</button>
+        </form>
+        <div class="ml-auto">
+            <div class="flex items-center gap-3">
+                <button type="button" class="px-4 py-2 text-xs font-bold uppercase tracking-wider bg-transparent border border-steel text-bone hover:border-blood hover:text-blood transition-colors" data-target="login">Connexion</button>
+                <button type="button" class="px-4 py-2 text-xs font-bold uppercase tracking-wider bg-crimson text-bone border border-blood hover:bg-blood transition-colors" data-target="signup">Inscription</button>
+            </div>
+            <form id="login" class="hidden"></form>
+            <form id="signup" class="hidden"></form>
+        </div>
+    </header>
+
+    <section class="relative min-h-[28rem] px-6 lg:px-[5.8vw] py-20 flex flex-col items-center justify-center text-center gap-4 bg-obsidian overflow-hidden border-b border-steel" style="background-image: linear-gradient(135deg, rgba(9,9,11,0.90) 20%, rgba(153,27,27,0.55) 100%), url('assets/bg-header.png'); background-size: cover; background-position: center;">
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold uppercase tracking-wider text-bone drop-shadow-lg">Klivio, l’allié de votre progression</h1>
+        <p class="text-sm sm:text-lg font-semibold uppercase tracking-[0.2em] text-zinc-200 max-w-2xl mb-4">Les meilleures formations sur le développement personnel</p>
+        <button class="px-8 py-3 text-xs sm:text-sm font-bold uppercase tracking-widest bg-crimson text-bone border border-blood hover:bg-blood transition-all shadow-[0_0_25px_rgba(220,38,38,0.35)]">En savoir plus</button>
+    </section>
+
+    <section id="formations" class="px-6 lg:px-[5.8vw] py-16 bg-iron border-b border-steel">
+        <h2 class="text-2xl sm:text-3xl font-extrabold uppercase tracking-widest text-bone border-l-4 border-blood pl-4">Les formations populaires</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-10">
+            <article class="relative group bg-obsidian border border-steel hover:border-blood transition-colors pb-5">
+                <img src="assets/img-course.png" alt="image pour formations" class="w-full h-48 object-cover opacity-90">
+                <p class="absolute top-40 right-3 bg-crimson text-bone text-xs font-bold px-3 py-1 border border-blood">15,99 € <del class="text-zinc-300 font-normal ml-1">60 €</del></p>
+                <h3 class="mt-5 px-5 text-lg font-bold text-bone uppercase tracking-wide">Parler en public</h3>
+                <p class="px-5 text-xs text-ash mt-1">Sonia Lefèvre | Coach prise de parole</p>
+                <div class="px-5 text-blood tracking-[0.2em] text-lg my-1">★★★★★</div>
+                <p class="px-5 text-sm text-zinc-300 leading-relaxed">Gagnez en aisance et captez votre auditoire</p>
+            </article>
+            <article class="relative group bg-obsidian border border-steel hover:border-blood transition-colors pb-5">
+                <img src="assets/img-course.png" alt="image pour formations" class="w-full h-48 object-cover opacity-90">
+                <p class="absolute top-40 right-3 bg-crimson text-bone text-xs font-bold px-3 py-1 border border-blood">15,99 € <del class="text-zinc-300 font-normal ml-1">60 €</del></p>
+                <h3 class="mt-5 px-5 text-lg font-bold text-bone uppercase tracking-wide">Gérer le stress</h3>
+                <p class="px-5 text-xs text-ash mt-1">Lucie Garnier | Formatrice</p>
+                <div class="px-5 text-blood tracking-[0.2em] text-lg my-1">★★★★☆</div>
+                <p class="px-5 text-sm text-zinc-300 leading-relaxed">Apprenez à rester serein face aux défis</p>
+            </article>
+            <article class="relative group bg-obsidian border border-steel hover:border-blood transition-colors pb-5">
+                <img src="assets/img-course.png" alt="image pour formations" class="w-full h-48 object-cover opacity-90">
+                <p class="absolute top-40 right-3 bg-crimson text-bone text-xs font-bold px-3 py-1 border border-blood">15,99 € <del class="text-zinc-300 font-normal ml-1">60 €</del></p>
+                <h3 class="mt-5 px-5 text-lg font-bold text-bone uppercase tracking-wide">Travailler en équipe</h3>
+                <p class="px-5 text-xs text-ash mt-1">David Moreau | Expert</p>
+                <div class="px-5 text-blood tracking-[0.2em] text-lg my-1">★★★★★</div>
+                <p class="px-5 text-sm text-zinc-300 leading-relaxed">Collaborez efficacement, même à distance</p>
+            </article>
+            <article class="relative group bg-obsidian border border-steel hover:border-blood transition-colors pb-5">
+                <img src="assets/img-course.png" alt="image pour formations" class="w-full h-48 object-cover opacity-90">
+                <p class="absolute top-40 right-3 bg-crimson text-bone text-xs font-bold px-3 py-1 border border-blood">15,99 € <del class="text-zinc-300 font-normal ml-1">60 €</del></p>
+                <h3 class="mt-5 px-5 text-lg font-bold text-bone uppercase tracking-wide">Gérer son temps</h3>
+                <p class="px-5 text-xs text-ash mt-1">Claire Dumas | Coach organisation</p>
+                <div class="px-5 text-blood tracking-[0.2em] text-lg my-1">★★★★☆</div>
+                <p class="px-5 text-sm text-zinc-300 leading-relaxed">Optimisez vos journées et gagnez en efficacité</p>
+            </article>
+            <button class="col-span-full justify-self-center mt-4 px-7 py-3 text-xs font-bold uppercase tracking-widest bg-transparent border border-crimson text-bone hover:bg-crimson transition-colors">Voir plus de formations</button>
+        </div>
+    </section>
+
+    <section class="px-6 lg:px-[5.8vw] py-16 bg-obsidian border-b border-steel">
+        <h2 class="text-2xl sm:text-3xl font-extrabold uppercase tracking-widest text-bone border-l-4 border-blood pl-4">Les formations récentes</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-10">
+            <article class="relative group bg-iron border border-steel hover:border-blood transition-colors pb-5">
+                <img src="assets/img-course.png" alt="image pour formations" class="w-full h-48 object-cover opacity-90">
+                <p class="absolute top-40 right-3 bg-crimson text-bone text-xs font-bold px-3 py-1 border border-blood">15,99 € <del class="text-zinc-300 font-normal ml-1">60 €</del></p>
+                <h3 class="mt-5 px-5 text-lg font-bold text-bone uppercase tracking-wide">Mieux communiquer</h3>
+                <p class="px-5 text-xs text-ash mt-1">Julien Martel | Coach en comm.</p>
+                <div class="px-5 text-blood tracking-[0.2em] text-lg my-1">★★★★★</div>
+                <p class="px-5 text-sm text-zinc-300 leading-relaxed">Améliorez vos échanges et votre impact relationnel</p>
+            </article>
+            <article class="relative group bg-iron border border-steel hover:border-blood transition-colors pb-5">
+                <img src="assets/img-course.png" alt="image pour formations" class="w-full h-48 object-cover opacity-90">
+                <p class="absolute top-40 right-3 bg-crimson text-bone text-xs font-bold px-3 py-1 border border-blood">15,99 € <del class="text-zinc-300 font-normal ml-1">60 €</del></p>
+                <h3 class="mt-5 px-5 text-lg font-bold text-bone uppercase tracking-wide">Maîtriser ses émotions</h3>
+                <p class="px-5 text-xs text-ash mt-1">Amel Benali | Psy. du travail</p>
+                <div class="px-5 text-blood tracking-[0.2em] text-lg my-1">★★★★★</div>
+                <p class="px-5 text-sm text-zinc-300 leading-relaxed">Développez calme et intelligence émotionnelle</p>
+            </article>
+            <article class="relative group bg-iron border border-steel hover:border-blood transition-colors pb-5">
+                <img src="assets/img-course.png" alt="image pour formations" class="w-full h-48 object-cover opacity-90">
+                <p class="absolute top-40 right-3 bg-crimson text-bone text-xs font-bold px-3 py-1 border border-blood">15,99 € <del class="text-zinc-300 font-normal ml-1">60 €</del></p>
+                <h3 class="mt-5 px-5 text-lg font-bold text-bone uppercase tracking-wide">Résoudre les problèmes</h3>
+                <p class="px-5 text-xs text-ash mt-1">Thomas Rivière | Expert</p>
+                <div class="px-5 text-blood tracking-[0.2em] text-lg my-1">★★★★☆</div>
+                <p class="px-5 text-sm text-zinc-300 leading-relaxed">Analysez, décidez et trouvez des solutions durables</p>
+            </article>
+            <article class="relative group bg-iron border border-steel hover:border-blood transition-colors pb-5">
+                <img src="assets/img-course.png" alt="image pour formations" class="w-full h-48 object-cover opacity-90">
+                <p class="absolute top-40 right-3 bg-crimson text-bone text-xs font-bold px-3 py-1 border border-blood">15,99 € <del class="text-zinc-300 font-normal ml-1">60 €</del></p>
+                <h3 class="mt-5 px-5 text-lg font-bold text-bone uppercase tracking-wide">Leadership positif</h3>
+                <p class="px-5 text-xs text-ash mt-1">Marc Nguyen | Consultant</p>
+                <div class="px-5 text-blood tracking-[0.2em] text-lg my-1">★★★★☆</div>
+                <p class="px-5 text-sm text-zinc-300 leading-relaxed">Inspirez, motivez et fédérez votre équipe</p>
+            </article>
+            <button class="col-span-full justify-self-center mt-4 px-7 py-3 text-xs font-bold uppercase tracking-widest bg-bone text-obsidian hover:bg-blood hover:text-bone transition-colors">Voir plus de formations</button>
+        </div>
+    </section>
+
+    <section class="px-6 lg:px-[5.8vw] py-20 bg-iron border-b border-steel grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-2 items-start">
+        <h2 class="col-span-full text-2xl sm:text-3xl font-extrabold uppercase tracking-widest text-center text-bone mb-8">Avis clients</h2>
+        <div class="md:col-start-1 md:row-span-4 flex flex-col items-center md:items-start text-center md:text-left mb-10 md:mb-0">
+            <img src="assets/juliette.png" alt="image pour avis clients" class="w-28 h-28 rounded-full object-cover border-2 border-blood mb-4">
+            <h3 class="text-xl font-bold uppercase tracking-wider text-bone">Juliette</h3>
+            <div class="text-blood tracking-[0.2em] text-xl my-1">★★★★★</div>
+            <p class="text-sm text-zinc-300 leading-relaxed mt-2">J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire et la progression est motivante parfait pour se former en autonomie.</p>
+        </div>
+        <img src="assets/camille.png" alt="image pour avis clients" class="md:col-start-2 w-28 h-28 rounded-full object-cover border-2 border-blood mx-auto md:mx-0 mb-4">
+        <h3 class="md:col-start-2 text-xl font-bold uppercase tracking-wider text-bone text-center md:text-left">Camille</h3>
+        <div class="md:col-start-2 text-blood tracking-[0.2em] text-xl text-center md:text-left my-1">★★★★★</div>
+        <p class="md:col-start-2 text-sm text-zinc-300 leading-relaxed text-center md:text-left mt-2">Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement.</p>
+    </section>
+
+    <section class="px-6 lg:px-[5.8vw] py-20 bg-obsidian border-b border-steel grid grid-cols-[2rem_1fr] lg:grid-cols-[2.5rem_1fr_1.05fr] gap-x-4 gap-y-5 items-center">
+        <h2 class="col-span-2 text-2xl sm:text-3xl font-extrabold uppercase tracking-widest text-bone border-l-4 border-blood pl-4 mb-4">Les avantages Klivio</h2>
+        <div class="hidden">
+            <i class="fa-solid fa-arrow-trend-up"></i>
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="col-start-1 w-7 h-7 fill-blood"><path d="M6.4,18L5,16.6L14.6,7H6V5H18V17H16V8.4L6.4,18Z"/></svg>
+        <p class="col-start-2 text-zinc-200 text-base sm:text-lg">Suivi de sa progression</p>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="col-start-1 w-7 h-7 fill-blood"><path d="M12.48,16.83l8.38-8.38l-1.3-1.3l-8.38,8.38l1.3,1.3ZM5.95,19q-2.5-0.13-3.73-1.05T1,15.28q0-1.63 1.34-2.64t3.71-1.21q0.97-0.07 1.46-0.31Q8,10.88 8,10.45Q8,9.8 7.26,9.48T4.83,9L5,7Q7.58,7.2 8.79,8.04T10,10.45q0,1.32-0.96,2.07q-0.96,0.75-2.84,0.9q-1.6,0.13-2.4,0.59T3,15.28q0,0.87 0.7,1.26T6.05,17l-0.1,2Zm7,0.18L8.83,15.05L18.38,5.5Q18.88,5 19.56,5t1.19,0.5L22.5,7.25Q23,7.75 23,8.44T22.5,9.63l-9.55,9.55ZM8.98,20q-0.42,0.1-0.75-0.23T8,19.02l0.83-3.97l4.13,4.13L8.98,20Z"/></svg>
+        <p class="col-start-2 text-zinc-200 text-base sm:text-lg">Exercices et QCM pour la mise en pratique</p>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="col-start-1 w-7 h-7 fill-blood"><path d="M4,21V19H20v2H4Zm8-4L7,12l1.4-1.4L11,13.2V3h2V13.2l2.6-2.6L17,12l-5,5Z"/></svg>
+        <p class="col-start-2 text-zinc-200 text-base sm:text-lg">Possibilité de télécharger/imprimer les formations</p>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="col-start-1 w-7 h-7 fill-blood"><path d="M8.85,16.83L12,14.93l3.15,1.93l-0.82-3.6l2.78-2.4l-3.65-0.33L12,7.13L10.55,10.5L6.9,10.83l2.78,2.43L8.85,16.83ZM5.83,21l1.63-7.03L2,9.25L9.2,8.63L12,2l2.8,6.63L22,9.25l-5.45,4.72L18.18,21L12,17.27L5.83,21ZM12,12.25Z"/></svg>
+        <p class="col-start-2 text-zinc-200 text-base sm:text-lg">Contenu qualitatif et vérifié</p>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="col-start-1 w-7 h-7 fill-blood"><path d="M12,21q-1.88,0-3.51-0.71T5.64,18.36T3.71,15.51T3,12T3.71,8.49T5.64,5.64Q6.85,4.42 8.49,3.71T12,3q2.05,0 3.89,0.88T19,6.35V4h2v6H15V8h2.75q-1.02-1.4-2.52-2.2T12,5Q9.08,5 7.04,7.04T5,12t2.04,4.96T12,19q2.63,0 4.59-1.7T18.9,13h2.05q-0.38,3.43-2.94,5.71T12,21Zm2.8-4.8L11,12.4V7h2v4.6l3.2,3.2l-1.4,1.4Z"/></svg>
+        <p class="col-start-2 text-zinc-200 text-base sm:text-lg">Suivi en autonomie, 24h/24, 7j/7</p>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="col-start-1 w-7 h-7 fill-blood"><path d="M12,22L9.33,18H4q-0.82,0-1.41-0.59T2,16V4Q2,3.17 2.59,2.59T4,2H20q0.83,0 1.41,0.59T22,4V16q0,0.82-0.59,1.41T20,18H14.68L12,22Zm0-3.6L13.6,16H20V4H4V16h6.4L12,18.4ZM12,10Z"/></svg>
+        <p class="col-start-2 text-zinc-200 text-base sm:text-lg">Espaces d’échanges dédiés pour poser ses questions sur les formations</p>
+        <img src="assets/avantages.png" alt="image les avantages klivio" class="hidden lg:block lg:col-start-3 lg:row-start-1 lg:row-span-7 w-full h-auto object-cover border border-steel grayscale-[30%] self-center">
+    </section>
+
+    <section class="px-6 lg:px-[5.8vw] py-20 bg-gradient-to-br from-crimson/90 via-red-950 to-obsidian border-b border-steel grid grid-cols-1 lg:grid-cols-2 gap-x-12 gap-y-6 items-center">
+        <img src="assets/become-author.png" alt="Devenir auteur" class="lg:row-span-2 w-full h-auto object-cover border border-bone/20">
+        <h2 class="self-end text-2xl sm:text-3xl font-extrabold uppercase tracking-widest text-bone">Créez vos formations avec Klivio</h2>
+        <div class="self-start grid grid-cols-[2rem_1fr] gap-x-4 gap-y-5 items-start text-zinc-100 text-base sm:text-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-7 h-7 fill-bone mt-0.5"><path d="M13.93,11.05L9.68,6.8L11.1,5.4l2.82,2.83L19.6,2.57L21,3.97l-7.07,7.08ZM8,18.5l6.95,1.9l5.95-1.85q-0.13-0.23-0.36-0.39T20,18H14.95q-0.68,0-1.08-0.05t-0.82-0.2l-2.32-0.77l0.55-1.95L13.3,15.7q0.43,0.13 1,0.2T16,16q0-0.28-0.16-0.53t-0.39-0.32L9.6,13H8v5.5ZM2,22V11H9.6q0.17,0 0.35,0.04t0.32,0.09l5.88,2.17q0.82,0.3 1.34,1.05T18,16h2q1.25,0 2.13,0.82T23,19v1l-8,2.5L8,20.55V22H2Zm2-2H6V13H4v7Z"/></svg>
+            <p>Commission unique, au pourcentage sur les ventes</p>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-7 h-7 fill-bone mt-0.5"><path d="M12,21l-1.45-1.3q-2.53-2.27-4.18-3.92q-1.65-1.65-2.63-2.96Q2.78,11.5 2.39,10.4T2,8.15Q2,5.8 3.58,4.22T7.5,2.65q1.3,0 2.48,0.55T12,4.75q0.85-1 2.03-1.55T16.5,2.65q2.35,0 3.93,1.57T22,8.15q0,1.15-0.39,2.25t-1.36,2.41q-0.97,1.31-2.63,2.96q-1.65,1.65-4.17,3.92L12,21Zm0-2.7q2.4-2.15 3.95-3.69t2.45-2.67t1.25-2.03Q20,9.02 20,8.15q0-1.5-1-2.5t-2.5-1q-1.17,0-2.17,0.66q-1,0.66-1.38,1.69h-1.9Q10.68,5.97 9.68,5.31T7.5,4.65q-1.5,0-2.5,1T4,8.15Q4,9.02 4.35,9.91T5.6,11.94t2.45,2.67T12,18.3Zm0-6.83Z"/></svg>
+            <p>Mise en avant sur la plateforme</p>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-7 h-7 fill-bone mt-0.5"><path d="M4.18,21q-0.52,0.13-0.91-0.26T3,19.83l1-4.78L8.95,20L4.18,21Zm4.78-1L4,15.05L15.45,3.6q0.58-0.57 1.42-0.57q0.85,0 1.43,0.57l2.1,2.1q0.57,0.57 0.57,1.43q0,0.85-0.57,1.42L8.95,20ZM16.88,5L6.53,15.35l2.13,2.13L19,7.13L16.88,5Z"/></svg>
+            <p>Contrôle total sur le cours : contenu, prix</p>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-7 h-7 fill-bone mt-0.5"><path d="M9.25,22l-0.4-3.2q-0.32-0.13-0.61-0.3T7.68,18.13L4.7,19.38L1.95,14.63l2.58-1.95Q4.5,12.5 4.5,12.34q0-0.16 0-0.34t0-0.34t0.03-0.34L1.95,9.38L4.7,4.63L7.68,5.88Q7.95,5.68 8.25,5.5t0.6-0.3L9.25,2h5.5l0.4,3.2q0.33,0.13 0.61,0.3t0.56,0.38L19.3,4.63l2.75,4.75l-2.57,1.95q0.02,0.18 0.02,0.34t0,0.34t0,0.34t-0.05,0.34l2.57,1.95l-2.75,4.75l-2.95-1.25q-0.27,0.2-0.57,0.38t-0.6,0.3L14.75,22H9.25ZM11,20h1.98l0.35-2.65q0.78-0.2 1.44-0.59t1.21-0.94l2.47,1.03l0.98-1.7l-2.15-1.63q0.13-0.35 0.17-0.74T17.5,12t-0.05-0.79q-0.05-0.39-0.17-0.74l2.15-1.63l-0.98-1.7L15.98,8.2q-0.55-0.57-1.21-0.96T13.33,6.65L13,4H11.03L10.68,6.65Q9.9,6.85 9.24,7.24T8.03,8.17L5.55,7.15L4.58,8.85l2.15,1.6Q6.6,10.83 6.55,11.2T6.5,12q0,0.4 0.05,0.77t0.17,0.75L4.58,15.15l0.98,1.7L8.03,15.8q0.55,0.58 1.21,0.96t1.44,0.59L11,20Zm1.05-4.5q1.45,0 2.47-1.03T15.55,12T14.53,9.52T12.05,8.5q-1.47,0-2.49,1.02T8.55,12t1.01,2.47t2.49,1.03ZM12,12Z"/></svg>
+            <p>Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos, téléchargement en PDF, suivi des statistiques des ventes, gestion de codes promos, gestion de la facturation, etc</p>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-7 h-7 fill-bone mt-0.5"><path d="M5,17.85q1.35-1.33 3.14-2.09T12,15t3.86,0.76T19,17.85V5H5V17.85Zm9.48-5.88Q15.5,10.95 15.5,9.5T14.48,7.02T12,6T9.53,7.02T8.5,9.5t1.03,2.47T12,13t2.48-1.03ZM5,21q-0.83,0-1.41-0.59T3,19V5Q3,4.17 3.59,3.59T5,3H19q0.83,0 1.41,0.59T21,5V19q0,0.82-0.59,1.41T19,21H5Zm1.73-2H17.28q-1.1-0.98-2.49-1.49T12,17T9.19,17.51Q7.78,18.02 6.73,19Zm4.21-8.44Q10.5,10.13 10.5,9.5t0.44-1.06T12,8t1.06,0.44T13.5,9.5t-0.44,1.06T12,11t-1.06-0.44ZM12,11.43Z"/></svg>
+            <p>Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d’auteur</p>
+        </div>
+    </section>
+
+    <section class="grid grid-cols-1 lg:grid-cols-2 border-b border-steel bg-iron lg:bg-[linear-gradient(90deg,#141417_50%,#09090b_50%)]">
+        <h2 class="lg:col-start-1 px-6 lg:px-[5.8vw] pt-16 pb-4 text-2xl sm:text-3xl font-extrabold uppercase tracking-widest text-bone border-l-4 border-blood ml-6 lg:ml-[5.8vw] pl-4">À propos de Klivio</h2>
+        <div class="contents">
+            <p class="lg:col-start-1 px-6 lg:px-[5.8vw] pb-4 text-zinc-300 text-base leading-relaxed">Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.</p>
+            <p class="lg:col-start-1 px-6 lg:px-[5.8vw] pb-16 text-zinc-300 text-base leading-relaxed">Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités d'apprentissage de qualité</p>
+            <img src="assets/logo.png" alt="fin de page" class="lg:col-start-2 lg:row-start-1 lg:row-span-3 self-center justify-self-center w-2/3 max-w-sm h-auto object-contain p-12 brightness-110 bg-obsidian lg:bg-transparent">
+        </div>
+    </section>
+
+    <section class="px-6 lg:px-[5.8vw] py-20 bg-iron border-b border-steel text-center">
+        <h2 class="text-2xl sm:text-3xl font-extrabold uppercase tracking-widest text-bone">Nous contacter</h2>
+        <div class="max-w-4xl mx-auto mt-10 border-t-2 border-blood pt-10">
+            <form action="/traitement" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                <label for="nom" class="md:col-start-1 md:row-start-1 text-xs uppercase tracking-widest text-ash self-end">Nom</label>
+                <input id="nom" name="nom" type="text" required class="md:col-start-1 md:row-start-2 w-full h-11 px-4 bg-obsidian border border-steel focus:border-blood text-bone outline-none transition-colors">
+                <label for="email" class="md:col-start-2 md:row-start-1 text-xs uppercase tracking-widest text-ash self-end">E-mail</label>
+                <input id="email" name="email" type="email" required class="md:col-start-2 md:row-start-2 w-full h-11 px-4 bg-obsidian border border-steel focus:border-blood text-bone outline-none transition-colors">
+                <label for="message" class="md:col-span-2 text-xs uppercase tracking-widest text-ash self-end">Votre message</label>
+                <textarea id="message" name="message" rows="5" required class="md:col-span-2 w-full p-4 bg-obsidian border border-steel focus:border-blood text-bone outline-none transition-colors"></textarea>
+                <button type="submit" class="md:col-span-2 justify-self-center w-full sm:w-80 py-3 text-xs font-bold uppercase tracking-widest bg-crimson text-bone border border-blood hover:bg-blood transition-colors mt-2">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="relative px-6 lg:px-[5.8vw] pt-14 pb-8 bg-obsidian text-ash border-t-4 border-crimson grid grid-cols-1 md:grid-cols-4 gap-10 items-start">
+        <img src="assets/logo.png" alt="the end" class="h-14 w-auto brightness-110">
+        <div class="space-y-2 text-xs">
+            <h4 class="text-sm font-bold uppercase tracking-wider text-bone mb-3">Mentions Légales</h4>
+            <p class="hover:text-blood cursor-pointer">CGU</p>
+            <p class="hover:text-blood cursor-pointer">CGV</p>
+            <p class="hover:text-blood cursor-pointer">FAQ</p>
+            <p class="hover:text-blood cursor-pointer">Contact</p>
+        </div>
+        <div class="grid grid-cols-[1.5rem_1fr] gap-y-2.5 items-center text-xs">
+            <h4 class="col-span-2 text-sm font-bold uppercase tracking-wider text-bone mb-1">Coordonnées</h4>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-4 h-4 fill-blood"><path d="M13.41,11.41Q14,10.83 14,10q0-0.83-0.59-1.41T12,8T10.59,8.59T10,10t0.59,1.41T12,12t1.41-0.59ZM12,19.35q3.05-2.8 4.53-5.09Q18,11.98 18,10.2q0-2.73-1.74-4.46Q14.53,4 12,4T7.74,5.74Q6,7.47 6,10.2q0,1.78 1.48,4.06T12,19.35ZM12,22q-4.02-3.43-6.01-6.36T4,10.2Q4,6.45 6.41,4.22T12,2t5.59,2.22T20,10.2q0,2.5-1.99,5.44Q16.03,18.58 12,22Zm0-12Z"/></svg>
+            <p>1 place république, 75003 Paris</p>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-4 h-4 fill-blood"><path d="M19.95,21q-3.13,0-6.18-1.36T8.23,15.78q-2.5-2.5-3.86-5.55T3,4.05Q3,3.6 3.3,3.3T4.05,3H8.1Q8.45,3 8.73,3.24T9.05,3.8L9.7,7.3Q9.75,7.7 9.68,7.97T9.4,8.45L6.98,10.9q0.5,0.93 1.19,1.79t1.51,1.66q0.78,0.78 1.63,1.44T13.1,17l2.35-2.35q0.22-0.23 0.59-0.34t0.71-0.06l3.45,0.7q0.35,0.1 0.57,0.36T21,15.9v4.05q0,0.45-0.3,0.75T19.95,21ZM6.03,9L7.68,7.35L7.25,5H5.03Q5.15,6.02 5.38,7.02T6.03,9Zm8.95,8.95q0.97,0.43 1.99,0.68T19,18.95v-2.2l-2.35-0.48l-1.68,1.68ZM6.03,9Zm8.95,8.95Z"/></svg>
+            <p>01.02.03.04.05</p>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-4 h-4 fill-blood"><path d="M4,20q-0.82,0-1.41-0.59T2,18V6Q2,5.18 2.59,4.59T4,4H20q0.83,0 1.41,0.59Q22,5.18 22,6V18q0,0.82-0.59,1.41T20,20H4Zm8-7L4,8V18H20V8l-8,5Zm0-2l8-5H4l8,5ZM4,8V6V8V18V8Z"/></svg>
+            <p>contact@klivio.fr</p>
+        </div>
+        <div class="flex flex-col gap-3">
+            <button class="px-6 py-2.5 text-xs font-bold uppercase tracking-wider bg-transparent border border-steel text-bone hover:border-blood hover:text-blood transition-colors">Connexion</button>
+            <button class="px-6 py-2.5 text-xs font-bold uppercase tracking-wider bg-crimson text-bone border border-blood hover:bg-blood transition-colors">Inscription</button>
+        </div>
+        <div class="col-span-full flex flex-wrap items-center gap-4 mt-4 pt-6 border-t border-steel text-xs">
+            <p class="mr-auto">© Klivio - 2025</p>
+            <p class="uppercase tracking-widest text-ash">Suivez - nous</p>
+            <img src="assets/facebook-brands-solid.png" alt="facebook" class="h-5 w-auto invert opacity-80 hover:opacity-100">
+            <img src="assets/x-twitter-brands-solid.png" alt="X" class="h-5 w-auto invert opacity-80 hover:opacity-100">
+            <img src="assets/instagram-brands-solid.png" alt="insta" class="h-5 w-auto invert opacity-80 hover:opacity-100">
+            <img src="assets/linkedin-brands-solid.png" alt="Linkedin" class="h-5 w-auto invert opacity-80 hover:opacity-100">
+        </div>
+    </section>
+</body>
+</html>
