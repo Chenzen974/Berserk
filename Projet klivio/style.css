@@ -658,3 +658,14 @@ form[action="/traitement"] label {
     font-size: 0.85rem;
     z-index: 10;
 }
+form[action="/traitement"] label {
+    color: #ffffff;
+    background-color: transparent;
+    width: fit-content;
+    font-size: 0.85rem;
+    z-index: 10;
+}
+
+form[action="/traitement"] textarea {
+    padding-top: 3rem;
+}
