@@ -645,7 +645,13 @@ section.the > img { height: 4.2rem; width: auto; }
     .réseaux p:first-child { flex: 0 0 100%; margin-right: 0; }
 }
 form[action="/traitement"] label {
-    color: #ffffff;
+    color: #0f172a;
+    background: transparent;
     font-size: 0.85rem;
+    font-weight: 600;
+}
+form[action="/traitement"] label {
+    color: #ffffff;
+    background-color: #0f172a;
     z-index: 10;
 }
